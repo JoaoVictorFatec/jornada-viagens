@@ -1,47 +1,47 @@
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
 
 header {
-    background-color: var(--background-tertiary-color);
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: flex-start;
-    padding: 38px 48px;
-    position: relative;
+  background-color: var(--background-tertiary-color);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 38px 48px;
+  position: relative;
 }
 
 nav {
-    display: none;
+  display: none;
 }
 
 .navigation-menu {
-    margin-top: 24px;
+  margin-top: 24px;
 }
 
-input[type="checkbox"]:checked ~ nav{
-    display: block;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    background-color: var(--background-tertiary-color);
+input[type="checkbox"]:checked ~ nav {
+  display: block;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: var(--background-tertiary-color);
 }
 
 .list-link {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
 }
 
 .list-link li a {
-    color: var(--text-secundary-color);
-    font-family: "Montserrat", sans-serif;
-    text-decoration: none;
+  color: var(--text-secundary-color);
+  font-family: "Montserrat", sans-serif;
+  text-decoration: none;
 }
 
 .logo img {
-    display: inline-block;
-    width: 68px;
-    height: 64px;
+  display: inline-block;
+  width: 68px;
+  height: 64px;
 }
