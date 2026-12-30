@@ -5,11 +5,24 @@
     background-size: cover;
 }
 
+.hero h2 {
+    padding: 88px 24px;
+    margin: 0;
+    text-align: center;
+    font-weight: var(--text-weight);
+    font-size: 20px;
+    line-height: 1.5;
+}
+
 @media screen and (min-width: 768px) {
     .hero-img {       
         height: 620px;
         background: url(../imgs/hero-tablet.jpg) no-repeat;
         background-size: cover;
+    }
+
+    .hero h2 {
+    padding: 88px 62px;
     }
 }
 
@@ -18,5 +31,9 @@
         height: 620px;
         background: url(../imgs/hero-destkop.jpg) no-repeat;
         background-size: cover;
+    }
+
+    .hero h2 {
+    padding: 88px 120px;
     }
 }
