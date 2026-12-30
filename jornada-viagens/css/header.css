@@ -42,10 +42,14 @@ input[type="checkbox"]:checked ~ nav {
   text-decoration: none;
 }
 
-.logo img {
+.img-mobile {
   display: inline-block;
   width: 68px;
   height: 64px;
+}
+
+.img-desktop {
+  display: none;
 }
 
 @media screen and (min-width: 768px) {
@@ -68,5 +72,39 @@ input[type="checkbox"]:checked ~ nav {
 
   .navigation-menu nav {
     display: block;
+  }
+
+  .navigation-menu li a:hover{
+    color: var(--primary-color);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  header {
+    padding: 38px 120px;  
+  }
+  
+  .logo {
+    width: 260px;
+    height: 64px;
+  }
+
+  .img-desktop {
+    display: block;
+    width: 288px
+  }
+  
+  .img-mobile {
+    display: none;
+  }
+
+  .navigation-menu li a:hover{
+    color: var(--primary-color);
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  header{
+    padding: 38px 160px;
   }
 }
